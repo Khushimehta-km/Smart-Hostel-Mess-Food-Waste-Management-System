@@ -1,2 +1,11 @@
-# Smart-Hostel-Mess-Food-Waste-Management-System
-Smart Hostel Mess Management System for Reducing Food Waste. The main goal of this project is to minimize food wastage in hostel mess by allowing students to select their meals in advance.”
+# Smart Hostel Food Waste Management System
+
+## How to Run
+
+1. Open project in IntelliJ / Eclipse
+2. Add MySQL Connector JAR
+3. Run Main.java
+
+## Database
+Create database:
+hostel_db
