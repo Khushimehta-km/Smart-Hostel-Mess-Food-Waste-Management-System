@@ -1,0 +1,9 @@
+=== Hostel Food Waste Report ===
+Generated: 2026-04-19
+Prepared: 0.00 kg
+Consumed: 0.00 kg
+Wasted: 0.00 kg
+Meals Booked: 0
+Donated: 0.00 kg
+Fertilizer: 0.00
+--- Activity Log ---
